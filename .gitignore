@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# 个人草稿（不进仓库）
+draft/
+scratch/
+*.draft.md
+
+# 本地配置
+.env
+.env.local
+
+# 临时输出
+*.log
+*.tmp
+
+# 脚本生成的输出仓库
+/SC-Soft2-LeetCode-Camp-built/
+/SC-Soft2-LeetCode-Camp-final/
+scripts/rebuild_output.log
